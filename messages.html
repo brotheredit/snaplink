@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SnapLink — Messages</title>
+<link rel="icon" href="assets/favicon.svg"/>
+<link rel="stylesheet" href="styles.css"/>
+<script defer type="module" src="scripts/app.js"></script></head><body>
+<header class="topbar">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="SnapLink"/></a>
+  <div class="search"><input id="searchBox" placeholder="Search posts, tags, people…"></div>
+  <div class="actions">
+    <nav class="navbar"><a href="index.html" class="">Feed</a><a href="explore.html" class="">Explore</a><a href="messages.html" class="active">Messages</a><a href="profile.html" class="">Profile</a><a href="settings.html" class="">Settings</a></nav>
+    <button id="btnLogin" class="btn">Login</button>
+    <button id="btnLogout" class="btn red" style="display:none">Logout</button>
+    <label class="switch"><input id="darkToggle" type="checkbox" class="toggle"/></label>
+  </div>
+</header>
+<main class="container">
+  <section class="grid" style="grid-template-columns:280px 1fr">
+    <aside class="card pane">
+      <h3 class="subtitle">Conversations</h3>
+      <div id="convoList" class="grid"></div>
+      <div class="pane">
+        <input id="startUser" placeholder="Start chat with @username" style="width:100%;padding:10px;border-radius:10px;border:1px solid #e5e7eb;background:#f7f8fb">
+        <button id="startChat" class="btn" style="margin-top:8px;width:100%">Start</button>
+      </div>
+    </aside>
+    <section class="card pane">
+      <div id="threadHeader" class="row"><strong>Open a conversation</strong></div>
+      <div id="threadBody" style="height:55vh;overflow:auto;border:1px dashed rgba(0,0,0,.15);border-radius:12px;padding:8px;background:rgba(255,255,255,.5)"></div>
+      <div class="row" style="margin-top:8px">
+        <input id="msgInput" placeholder="Write a message…" style="flex:1;padding:10px;border-radius:10px;border:1px solid #e5e7eb;background:#f7f8fb">
+        <button id="sendMsg" class="btn">Send</button>
+      </div>
+    </section>
+  </section>
+</main>
+<footer class="footer">Messages are real‑time via Firestore.</footer>
+</body></html>

@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SnapLink — Profile</title>
+<link rel="icon" href="assets/favicon.svg"/><link rel="stylesheet" href="styles.css"/>
+<script defer type="module" src="scripts/app.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-inner">
+  <a class="brand" href="/"><img src="assets/logo.svg" alt=""><span class="word">SnapLink</span></a>
+  <div class="pills"><select id="themeSelect" class="pill"><option value="midnight">Midnight</option><option value="starboard">Starboard</option><option value="neon">Neon</option></select> <a href="index.html" class="pill">Feed</a><a href="messages.html" class="pill">Messages</a><a href="settings.html" class="pill">Settings</a></div>
+</div></div>
+
+<main class="container">
+  <section class="card">
+    <div class="profile-cover"></div>
+    <div class="profile-info">
+      <img id="profileAvatar" src="assets/avatar.svg" alt="avatar">
+      <div>
+        <h2 id="profileName">User</h2>
+        <div class="badge" id="profileHandle">@user</div>
+        <div class="muted tiny"><span id="followersCount">0</span> followers • <span id="followingCount">0</span> following</div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:8px">
+        <button id="followBtn" class="btn">Follow</button>
+        <label class="btn ghost">Avatar<input id="avatarUpload" type="file" accept="image/*" hidden></label>
+        <button id="editProfileBtn" class="btn ghost">Edit</button>
+      </div>
+    </div>
+    <div class="section">
+      <textarea id="bio" rows="3" placeholder="Describe your vibe…" style="width:100%;padding:10px;border-radius:10px;border:1px solid var(--edge);background:#0b1744;color:var(--ink)"></textarea>
+      <div class="row" style="margin-top:8px"><button id="saveProfile" class="btn">Save Profile</button></div>
+    </div>
+  </section>
+
+  <section class="card section">
+    <h3>Beacons</h3>
+    <div id="profilePosts" class="masonry"></div>
+  </section>
+</main>
+
+<footer class="footer">Profile URLs support <code>/@handle</code>.</footer>
+</body></html>

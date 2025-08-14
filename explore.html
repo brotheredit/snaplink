@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SnapLink — Explore</title>
+<link rel="icon" href="assets/favicon.svg"/><link rel="stylesheet" href="styles.css"/>
+<script defer type="module" src="scripts/app.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-inner">
+  <a class="brand" href="/"><img src="assets/logo.svg" alt=""><span class="word">SnapLink</span></a>
+  <div class="pills"><select id="themeSelect" class="pill"><option value="midnight">Midnight</option><option value="starboard">Starboard</option><option value="neon">Neon</option></select> <a href="index.html" class="pill">Feed</a><a href="messages.html" class="pill">Messages</a><a href="settings.html" class="pill">Settings</a></div>
+</div></div>
+
+<main class="container">
+  <section class="card section">
+    <h3>Trending Tags</h3>
+    <div id="trendingTags" class="nav-list"></div>
+  </section>
+  <section class="card section">
+    <h3>Discover Images</h3>
+    <div id="discoverGrid" class="masonry"></div>
+  </section>
+</main>
+</body></html>

@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SnapLink — Feed</title>
+<link rel="icon" href="assets/favicon.svg"/><link rel="stylesheet" href="styles.css"/>
+<script defer type="module" src="scripts/app.js"></script>
+</head><body>
+<div class="topbar"><div class="topbar-inner">
+  <a class="brand" href="/"><img src="assets/logo.svg" alt=""><span class="word">SnapLink</span></a>
+  <div class="search"><input id="searchBox" placeholder="Search beacons, tags, people…"></div>
+  <div class="pills"><select id="themeSelect" class="pill"><option value="midnight">Midnight</option><option value="starboard">Starboard</option><option value="neon">Neon</option></select> 
+    <button id="btnLogin" class="pill">Sign In</button>
+    <button id="btnLogout" class="pill" style="display:none">Sign Out</button>
+    <label class="pill"><input id="darkToggle" type="checkbox"/> Dark</label>
+  </div>
+</div></div>
+
+<main class="container layout">
+  <aside class="rail">
+    <div class="card section">
+      <h3>Navigate</h3>
+      <div class="nav-list">
+        <a href="index.html" class="nav-item active">Feed</a>
+        <a href="explore.html" class="nav-item">Explore</a>
+        <a href="messages.html" class="nav-item">Messages</a>
+        <a href="settings.html" class="nav-item">Settings</a>
+      </div>
+      <div class="rule"></div>
+      <div class="section"><small class="muted">Distinct design — not based on any other platform.</small></div>
+    </div>
+  </aside>
+
+  <section>
+    <div class="card section composer">
+      <img src="assets/avatar.svg" class="avatar" alt="you">
+      <div>
+        <input id="composerText" type="text" placeholder="Drop a beacon… (verify email to post)"/>
+        <div class="row" style="margin-top:8px">
+          <label class="pill"><input type="file" id="composerImage" accept="image/*" hidden>Attach Media</label>
+          <span class="tag">#snap</span><span class="tag">#fresh</span>
+          <button id="postBtn" class="btn" style="margin-left:auto">Publish</button>
+        </div>
+        <div id="preview" style="margin-top:8px"></div>
+      </div>
+    </div>
+
+    <div id="feed" class="masonry"></div>
+  </section>
+
+  <aside class="rail">
+    <div class="card section right-now">
+      <h3>Now</h3>
+      <div class="kpi"><span>Notifications</span><strong id="notifCount">0</strong></div>
+      <div class="kpi"><span>Following</span><strong id="followingCount">0</strong></div>
+      <div class="kpi"><span>Followers</span><strong id="followersCount">0</strong></div>
+    </div>
+    <div class="card section">
+      <h3>People to Follow</h3>
+      <div id="suggestList" class="nav-list"></div>
+    </div>
+  </aside>
+</main>
+
+<footer class="footer">© 2025 SnapLink — distinctly designed.</footer>
+
+<div class="donation-float" onclick="window.open('https://paypal.me/YourLink', '_blank')">
+    ❤️ <span id="donation-total-float">$0</span>
+</div>
+
+
+<div class="create-post-float" onclick="document.getElementById('publish-form').scrollIntoView({behavior: 'smooth'})">
+    ➕
+</div>
+
+</body></html>

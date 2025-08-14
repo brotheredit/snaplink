@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SnapLink — Settings</title>
+<link rel="icon" href="assets/favicon.svg"/>
+<link rel="stylesheet" href="styles.css"/>
+<script defer type="module" src="scripts/app.js"></script></head><body>
+<header class="topbar">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="SnapLink"/></a>
+  <div class="search"><input id="searchBox" placeholder="Search posts, tags, people…"></div>
+  <div class="actions">
+    <nav class="navbar"><a href="index.html" class="">Feed</a><a href="explore.html" class="">Explore</a><a href="messages.html" class="">Messages</a><a href="profile.html" class="">Profile</a><a href="settings.html" class="active">Settings</a></nav>
+    <button id="btnLogin" class="btn">Login</button>
+    <button id="btnLogout" class="btn red" style="display:none">Logout</button>
+    <label class="switch"><input id="darkToggle" type="checkbox" class="toggle"/></label>
+  </div>
+</header>
+<main class="container settings">
+  <section class="card pane">
+    <h3 class="subtitle">Account</h3>
+    <div class="row"><span>Email</span><span id="accEmail" class="muted"></span></div>
+    <div class="row"><span>Verified</span><span id="accVerified" class="muted"></span></div>
+    <div class="row"><button id="verifyEmail" class="btn">Send verification email</button></div>
+  </section>
+  <section class="card pane">
+    <h3 class="subtitle">Privacy</h3>
+    <div class="row"><span>Private account</span><input id="privateToggle" type="checkbox" class="toggle"></div>
+  </section>
+  <section class="card pane">
+    <h3 class="subtitle">Appearance</h3>
+    <div class="row"><span>Dark mode</span><input id="darkMode" type="checkbox" class="toggle"></div>
+  </section>
+</main>
+<footer class="footer">Settings sync to Firestore.</footer>
+</body></html>
